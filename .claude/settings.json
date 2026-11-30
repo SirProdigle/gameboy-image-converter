@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "fullstack-backend@fullstack-dev-skills": true,
+    "fullstack-data@fullstack-dev-skills": true
+  }
+}
